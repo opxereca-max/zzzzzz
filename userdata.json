@@ -1,0 +1,20 @@
+[
+    {
+        "username": "Admin",
+        "key": "OPB13-ADMIN-PREMIUM",
+        "device_id": "",
+        "expirydate": "31-12-2029"
+    },
+    {
+        "username": "TestUser",
+        "key": "TEST-KEY-12345",
+        "device_id": "opb13-1725858000000-abcdef123",
+        "expirydate": "31-10-2025"
+    },
+    {
+        "username": "ExpiredUser",
+        "key": "EXPIRED-KEY-67890",
+        "device_id": "",
+        "expirydate": "01-01-2024"
+    }
+]
